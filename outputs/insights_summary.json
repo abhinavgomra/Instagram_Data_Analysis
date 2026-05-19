@@ -1,0 +1,19 @@
+{
+  "dataset_rows": {
+    "users": 100,
+    "photos": 257,
+    "likes": 8782,
+    "comments": 7488,
+    "follows": 7623
+  },
+  "engagement_summary": {
+    "avg_likes": 34.171,
+    "avg_comments": 29.136,
+    "avg_engagement_rate_pct": 82.969,
+    "median_engagement_rate_pct": 82.895
+  },
+  "best_content_type_by_mean_engagement": "photo",
+  "best_hashtag_bucket": "5+",
+  "observed_baseline_slot": "Thursday 08:00 IST",
+  "schedule_confidence": "low"
+}
